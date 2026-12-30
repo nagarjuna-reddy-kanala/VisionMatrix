@@ -1,0 +1,17 @@
+VCD info: dumpfile reports/vision_matrix.vcd opened for output.
+[PASS] ZERO (mode= INT8, size=2x2)
+[PASS] IDENTITY (mode= INT8, size=2x2)
+[PASS] RANDOM (mode= INT8, size=2x2)
+[PASS] ZERO (mode=INT16, size=2x2)
+[PASS] IDENTITY (mode=INT16, size=2x2)
+[PASS] RANDOM (mode=INT16, size=2x2)
+[PASS] ZERO (mode= INT8, size=4x4)
+[PASS] IDENTITY (mode= INT8, size=4x4)
+[PASS] RANDOM (mode= INT8, size=4x4)
+[PASS] ZERO (mode=INT16, size=4x4)
+[PASS] IDENTITY (mode=INT16, size=4x4)
+[PASS] RANDOM (mode=INT16, size=4x4)
+=======================================
+SUMMARY: 12 PASSED, 0 FAILED
+=======================================
+tb/tb_vision_matrix.v:154: $finish called at 13386000 (1ps)
